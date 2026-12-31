@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/RawiaAhmed/arabic-embed-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/RawiaAhmed/arabic-embed-bench/actions/workflows/ci.yml)
 
-Which open embedding model finds the right Quran verse for a question asked in Arabic or English? Three multilingual models, three chunking strategies, 50 hand-written questions with verified gold verses, and one result I did not expect: **as published, the Arabic text is almost unsearchable.**
+Which open embedding model finds the right Quran verse for a question asked in Arabic or English? Three multilingual models, three chunking strategies, 50 purpose-written questions with verified gold verses, and one result I did not expect: **as published, the Arabic text is almost unsearchable.**
 
 Built on [quran-dataset](https://github.com/RawiaAhmed/quran-dataset) (Day 1).
 
